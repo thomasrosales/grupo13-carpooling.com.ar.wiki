@@ -8,3 +8,6 @@
 
 # Entrega 2
 [Diagrama Entidad Relación](https://docs.google.com/drawings/d/1JrYzTtHhX0ebRwVMn_jZtlNLV0nWpu2_VYGjd2daKF0/edit?usp=sharing)
+
+# Entrega 3
+[Plan de Gestion de Proyecto V1](https://drive.google.com/open?id=1lFeN-qO-1MuQfO-BJCEIkbofpPJVH3HT)
