@@ -11,3 +11,6 @@
 
 # Entrega 3
 [Plan de Gestion de Proyecto V1](https://drive.google.com/open?id=1lFeN-qO-1MuQfO-BJCEIkbofpPJVH3HT)
+
+[Riesgos V02](https://drive.google.com/open?id=1fav8w5npm_UtRVveneVKdgEFvrP_qUJu)
+
